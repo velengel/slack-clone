@@ -22,16 +22,16 @@
 
 ### フェーズ 0: プロジェクトのセットアップ
 
-1.  **リポジトリの初期化:** `git init`
-2.  **バックエンドのセットアップ:**
-    *   `npm init -y`
-    *   TypeScript, Express, Socket.IO, Vitest等のインストール
-    *   基本的なディレクトリ構成の作成 (`src`, `tests`)
-    *   `Hello, World!`レベルのAPIエンドポイントとテストの作成
-3.  **フロントエンドのセットアップ:**
-    *   `npm create vite@latest` でReact(TypeScript)プロジェクトを作成
-    *   Vitest, React Testing Library, Socket.IO client等のインストール
-    *   基本的なコンポーネントとテストの作成
+- [x] **リポジトリの初期化:** `git init`
+- [x] **バックエンドのセットアップ:**
+    - [x] `npm init -y`
+    - [x] TypeScript, Express, Socket.IO, Vitest等のインストール
+    - [x] 基本的なディレクトリ構成の作成 (`src`, `tests`)
+    - [x] `Hello, World!`レベルのAPIエンドポイントとテストの作成
+- [x] **フロントエンドのセットアップ:**
+    - [x] `npm create vite@latest` でReact(TypeScript)プロジェクトを作成
+    - [x] Vitest, React Testing Library, Socket.IO client等のインストール
+    - [x] 基本的なコンポーネントとテストの作成
 
 ### フェーズ 1: コアモデルのTDD (バックエンド)
 

@@ -37,19 +37,19 @@
 
 ドメインの中核となるモデルを、テスト先行で実装します。
 
-1.  **`Message`モデル:**
-    *   プロパティ: `id`, `text`, `userId`, `channelId`, `createdAt`
-    *   テスト: モデルの生成、基本的なバリデーション
-2.  **`Channel`モデル:**
-    *   プロパティ: `id`, `name`
-    *   テスト: モデルの生成
-3.  **`User`モデル:**
-    *   プロパティ: `id`, `name`
-    *   テスト: モデルの生成
-4.  **インメモリでのデータ永続化:** まずはシンプルな配列やMapを使い、API経由でデータを操作できるようにします。（DB接続は後回し）
-    *   メッセージ投稿API (`POST /api/channels/:channelId/messages`)
-    *   メッセージ取得API (`GET /api/channels/:channelId/messages`)
-    *   チャンネルリスト取得API (`GET /api/channels`)
+- [x] **`Message`モデル:**
+    - [x] プロパティ: `id`, `text`, `userId`, `channelId`, `createdAt`
+    - [x] テスト: モデルの生成、基本的なバリデーション
+- [x] **`Channel`モデル:**
+    - [x] プロパティ: `id`, `name`
+    - [x] テスト: モデルの生成
+- [x] **`User`モデル:**
+    - [x] プロパティ: `id`, `name`
+    - [x] テスト: モデルの生成
+- [ ] **インメモリでのデータ永続化:** まずはシンプルな配列やMapを使い、API経由でデータを操作できるようにします。（DB接続は後回し）
+    - [ ] メッセージ投稿API (`POST /api/channels/:channelId/messages`)
+    - [ ] メッセージ取得API (`GET /api/channels/:channelId/messages`)
+    - [ ] チャンネルリスト取得API (`GET /api/channels`)
 
 ### フェーズ 2: 最小限のUIとリアルタイム通信
 

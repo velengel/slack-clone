@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { Message } from './message';
+import { Message } from './message.js';
 
 describe('Message Model', () => {
   it('should create a message with the correct properties', () => {

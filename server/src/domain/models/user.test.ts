@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { User } from './user';
+import { User } from './user.js';
 
 describe('User Model', () => {
   it('should create a user with the correct properties', () => {

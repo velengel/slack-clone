@@ -7,6 +7,12 @@ app.get('/', (req, res) => {
   res.send('Hello World!');
 });
 
+app.get('/api/channels', (req, res) => {
+  res.json([]);
+});
+
 app.listen(port, () => {
   console.log(`Server is running at http://localhost:${port}`);
 });
+
+export { app };

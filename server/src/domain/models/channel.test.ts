@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { Channel } from './channel';
+import { Channel } from './channel.js';
 
 describe('Channel Model', () => {
   it('should create a channel with the correct properties', () => {

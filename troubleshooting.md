@@ -192,3 +192,33 @@ export default defineConfig({
 *   **修正後:** `private db: import('better-sqlite3').Database;`
 
 修正後、バックエンドサーバーを再起動する。
+
+## 8. Mermaid図のパースエラー
+
+### 問題
+`design.md`に記述したMermaid図がGitHub上で正しくレンダリングされず、`Parse error on line 2: ...` のようなエラーが発生する。
+
+### 原因
+Mermaidの構文が厳密であり、特にノードのテキストや矢印のラベルに特殊文字（括弧など）が含まれる場合に、引用符で囲む必要がある。また、矢印のラベルの記述方法も正確である必要がある。
+
+### 解決策
+1.  **ノードのテキストに括弧が含まれる場合:** ノードのテキスト全体を二重引用符で囲む。
+    *   **修正前:** `A[Client (React/Vite)]`
+    *   **修正後:** `A["Client (React/Vite)"]`
+2.  **矢印のラベル:** 矢印のラベルも二重引用符で囲み、`-- "ラベル" -->` の形式で記述する。
+    *   **修正前:** `-- HTTP (REST API) -->`
+    *   **修正後:** `-- "HTTP (REST API)" -->`
+
+### 修正過程
+*   **初期エラー:** `A[Client (React/Vite)] -- HTTP (REST API) --> B(Server (Node.js/Express))` の部分でエラー。
+*   **最初の試み:** 矢印のラベルを引用符で囲む。
+    ```mermaid
+    graph TD
+        A[Client (React/Vite)] -- "HTTP (REST API)" --> B(Server (Node.js/Express))
+        A -- "WebSocket (Socket.IO)" --> B
+        B -- "SQLite (better-sqlite3)" --> C(Data Models)
+    ```
+    → これでもエラーが解消されなかった。
+*   **シンプルな図での確認:** `graph TD A-->B` に置き換えてエラーが解消されることを確認。
+*   **ノードテキストの追加:** `A[Client (React/Vite)]-->B(Server (Node.js/Express))` のようにノードテキストを追加した際に再度エラーが発生。
+*   **ノードテキストの引用符囲み:** ノードテキストに括弧が含まれるため、`A["Client (React/Vite)"]-->B("Server (Node.js/Express)")` のように引用符で囲むことでエラーが解消された。

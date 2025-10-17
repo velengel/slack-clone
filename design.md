@@ -8,9 +8,9 @@
 
 ```mermaid
 graph TD
-    A[Client (React/Vite)] -- HTTP (REST API) --> B(Server (Node.js/Express))
-    A -- WebSocket (Socket.IO) --> B
-    B -- SQLite (better-sqlite3) --> C(Data Models)
+    A["Client (React/Vite)"] -- "HTTP (REST API)" --> B("Server (Node.js/Express)")
+    A -- "WebSocket (Socket.IO)" --> B
+    B -- "SQLite (better-sqlite3)" --> C("Data Models")
 ```
 
 ## 2. 技術スタックと選択理由
